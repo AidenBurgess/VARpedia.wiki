@@ -1,0 +1,1 @@
+How we used git and what conventions/processes we used
