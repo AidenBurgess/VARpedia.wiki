@@ -7,6 +7,6 @@
 - [Testing](https://github.com/timovv/306/wiki/Testing)
 - [References / External Sources](https://github.com/timovv/306/wiki/External-Sources)
 - [Admin](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Admin)
-  - [Meeting Minutes](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Meeting-Minutes)
+  - [Meeting Times](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Meeting-Times)
   - [Code Style](https://github.com/timovv/306/wiki/Code-Style)
   - [Git Practices](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Git-Practices)
