@@ -6,7 +6,7 @@
   - [Pruning](https://github.com/timovv/306/wiki/Pruning-Techniques)
 - [Testing](https://github.com/timovv/306/wiki/Testing)
 - [Design Decisions](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Design-Decisions)
-- [References / External Sources](https://github.com/timovv/306/wiki/External-Sources)
+- [References / External Sources](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/References)
 - [Admin](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Admin)
   - [Meeting Times](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Meeting-Times)
   - [Code Style](https://github.com/timovv/306/wiki/Code-Style)
