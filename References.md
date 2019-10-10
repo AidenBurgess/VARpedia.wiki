@@ -3,7 +3,5 @@
 * [JFoenix](http://www.jfoenix.com/documentation.html)
 
 ## Code snippets
-* [SetRowFactory](https://stackoverflow.com/questions/30889732/javafx-tableview-change-row-color-based-on-column-value)
-https://stackoverflow.com/users/866390/joe-almore
-
-https://www.youtube.com/watch?v=xxCVzeT4_Hg - For draggable UI maybe.
+* [SetRowFactory - Joe Almore](https://stackoverflow.com/questions/30889732/javafx-tableview-change-row-color-based-on-column-value)
+* [Draggable Windows - pmoule](https://stackoverflow.com/questions/13206193/how-to-make-an-undecorated-window-movable-draggable-in-javafx)
