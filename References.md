@@ -7,5 +7,7 @@
 * [Draggable Windows - pmoule](https://stackoverflow.com/questions/13206193/how-to-make-an-undecorated-window-movable-draggable-in-javafx)  
 https://stackoverflow.com/questions/47559491/making-a-search-bar-in-javafx  
 ^ might use for searching through table
+https://stackoverflow.com/questions/22542015/how-to-add-a-mouse-doubleclick-event-listener-to-the-cells-of-a-listview-in-java  
+^ might use for double click functionality   
 
 ## Music
