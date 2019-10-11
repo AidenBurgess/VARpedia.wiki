@@ -1,5 +1,5 @@
 - [Home](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki)
-- [Testing](https://github.com/timovv/306/wiki/Testing)
+- [Testing](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Testing)
 - [Design Decisions](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Design-Decisions)
 - [Work Logs](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Work-Log)
   - [Aiden](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Work-Log---Aiden)
