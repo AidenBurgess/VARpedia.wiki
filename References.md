@@ -11,3 +11,6 @@ https://stackoverflow.com/questions/22542015/how-to-add-a-mouse-doubleclick-even
 ^ might use for double click functionality   
 
 ## Music
+* [Romance for Piano and Cello by Martijn de Boer](http://dig.ccmixter.org/files/NiGiD/50238)
+* [Entre Les Murs by Martijn de Boer](http://dig.ccmixter.org/files/NiGiD/58457)
+* [Mattioli Prelude by Martijn de Boer](http://dig.ccmixter.org/files/NiGiD/50958)
