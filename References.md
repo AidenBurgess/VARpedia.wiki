@@ -5,6 +5,8 @@
 ## Code snippets
 * [SetRowFactory - Joe Almore](https://stackoverflow.com/questions/30889732/javafx-tableview-change-row-color-based-on-column-value)
 * [Draggable Windows - pmoule](https://stackoverflow.com/questions/13206193/how-to-make-an-undecorated-window-movable-draggable-in-javafx)  
+* [Change tooltip timing - Igor Luzhanov](https://stackoverflow.com/questions/26854301/how-to-control-the-javafx-tooltips-delay)
+
 https://stackoverflow.com/questions/47559491/making-a-search-bar-in-javafx  
 ^ might use for searching through table
 https://stackoverflow.com/questions/22542015/how-to-add-a-mouse-doubleclick-event-listener-to-the-cells-of-a-listview-in-java  
