@@ -7,5 +7,4 @@
 - [References / External Sources](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/References)
 - [Admin](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Admin)
   - [Meeting Times](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Meeting-Times)
-  - [Code Style](https://github.com/timovv/306/wiki/Code-Style)
   - [Git Practices](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Git-Practices)
