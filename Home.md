@@ -4,10 +4,10 @@ This space will be used for all _non-code_ things such as documentation, design 
 
 ## Team Members:
 
-| Name                | UPI     | Github Username                                |
-| ------------------- | ------- | ---------------------------------------------  |
-| Flynn Huijser       | lhui077 | [lhuijser](https://github.com/lhuijser)        |
-| Aiden Burgess       | abur970 | [AidenBurgess](https://github.com/AidenBurgess)|
+| Name                | UPI     | Github Username                                | Work Log  |
+| ------------------- | ------- | ---------------------------------------------  | --------- |
+| Flynn Huijser       | lhui077 | [lhuijser](https://github.com/lhuijser)        | [Flynn]() |
+| Aiden Burgess       | abur970 | [AidenBurgess](https://github.com/AidenBurgess)| [Aiden]() |
 
 ## Useful Links:
 * [Meeting Times](https://github.com/AidenBurgess/SOFTENG_206_A04/wiki/Meeting-Times)
