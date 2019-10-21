@@ -1,9 +1,9 @@
 06/10/19
-Meetup
-Git setup
-Planning
-Trello
-Splitting work
+* Meetup
+* Git setup
+* Planning
+* Trello
+* Splitting work
 
 8/10/19
 
