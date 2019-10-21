@@ -56,7 +56,7 @@
 * Changed GUI layout and added more help buttons
 * Added multiple music options for the background music
 * Added a dropdown box with string representations of each song in it, so the user can select a background song and play it, and added the functionality to this, making it work with the toggle button as well.
-* Added more prevention of mistakes and error handling such as disabling the play and delete buttons if there are no videos available or no video is selected, and removing unnecessary dialogs/popups.
+* Added more prevention of mistakes and error handling such as disabling the play and delete buttons if there are no videos available, and removing unnecessary dialogs/popups.
 
 ***
 
@@ -88,25 +88,39 @@
 ***
 
 18/10/19
-* Commented and added JavaDocs to several classes
+* Commented a large amount of code and added JavaDocs to several classes
 
 ***
 
 19/10/19
-* 
-*
-*
+* Commented a large amount of code and added JavaDocs to several classes
+* Deleted unnecessary code and files
+* Refactored NewHomePage and NewVideoCreation to the names HomePage and VideoCreation for readability and so that the names reflect the purpose of these classes. Changed all references to these throughout the rest of the code to fit the new names.
+* Remove println statements from debugging etc. to tidy up the code, and to make sure nothing is being printed to the console when the application is in use.
+* Rearranged and re-commented controller classes, as well as the CSS stylesheet, to make them easier to read and traverse/change
+* Made play/delete buttons unusable until a video has been selected
+* Added another safety feature: Protect children from seeing inappropriate content by disallowing the search of "naughty"/inappropriate words.
+* Disallowed spaces in video names, and disallowed the use of "naughty" words in video names
+* Added gradients to the styling of the GUI - specifically the background
+* Changed the layout of the GUI so it appeared more spacious/less cluttered
 
 ***
 
 20/10/19
-*
-*
-*
+* More comments and javadocs added
+* Shorten help messages that show up when you hover over "?" help buttons - make it more usable for children
+* Brighten the background colours - were too faint before
+* Removed unused CSS code
+* Added extra "?" help buttons for new features
 
 ***
 
 21/10/19
-*
-*
-*
+* Added a star icon and "?" help button to the review player - basis for favourites system
+* Updated serialization to include a Boolean favourite aspect 
+* Added extra column in the table on the home page representing whether each video is a favourite or not
+* Added all code to implement the favourites system - child can now click the star in the review video player to add it to their favourites - this is represented in the table on the home page as well.
+* Updated styling of table on the home page to accomodate the new column
+* Naughty word checking wasn't completely working as expected, so fixed this
+
+***
