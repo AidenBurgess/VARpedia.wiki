@@ -89,6 +89,7 @@
 
 18/10/19
 * Commented a large amount of code and added JavaDocs to several classes
+* Set up and made the skeleton for my report and the user manual
 
 ***
 
@@ -122,5 +123,16 @@
 * Added all code to implement the favourites system - child can now click the star in the review video player to add it to their favourites - this is represented in the table on the home page as well.
 * Updated styling of table on the home page to accomodate the new column
 * Naughty word checking wasn't completely working as expected, so fixed this
+* Worked on the user manual
+* Worked on the report
+
+***
+
+22/10/19
+* TableView of videos on the home page now shows a star icon in the "favourite" column if the video has been added as a favourite, rather than "true" or "false"
+* Fixed the TableView column widths based on the above change
+* Added code that reduces the delay time between the user hovering over a help button and the help text actually appearing
+* Worked on the user manual
+* Worked on the report
 
 ***
