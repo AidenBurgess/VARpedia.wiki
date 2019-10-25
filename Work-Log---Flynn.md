@@ -161,5 +161,7 @@
 * Made extra changes to ReviewControllerHelper and ReviewController to further refactor these classes.
 * Shortened classes by removing unnecessary methods
 * Added to the HomePage javadoc to make it clear that this is the main class of the application (a.k.a. the class you run the application from)
+* Edited the tooltip texts
+* Worked on my report
 
 ***
