@@ -1,13 +1,19 @@
 ## 06/10/19  
-* Meetup  
-* Git setup  
-* Planning  
-* Trello  
-* Splitting work  
+* Initial meetup with Flynn for this project  
+* Setup git repo for project  
+* Planning how to split up work and work flow  
+* Initial design for project  
+* Setup Trello project  
+* Add initial ideas and issues to Trello  
 
 ***
 
-## 8/10/19 
+## 8/10/19  
+* Made new VideoCreation class to manage all details associated with videos  
+* Serialization of video creations  
+* Make video creation process work in regards to serialization  
+* Populate tableview on home page with columns and videos  
+* Populate voice list in review player  
 
 ***
 
