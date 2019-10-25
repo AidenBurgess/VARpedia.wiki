@@ -99,4 +99,5 @@
 * Make transcript area uneditable in review page
 * Refactored functionality of HomeController into HomeControllerHelper
 * Refactored functionality of ReviewController into ReviewControllerHelper
+* Added photos to README
 ***
