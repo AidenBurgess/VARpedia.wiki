@@ -1,4 +1,4 @@
-06/10/19
+## 06/10/19
 * Team meeting
 * Git and Trello setup
 * Planning
@@ -8,7 +8,7 @@
 
 ***
 
-7/10/19
+## 7/10/19
 * Did research on childrens' applications and learning tools, and made design decisions regarding implementation and design in consultation with Aiden w.r.t. the results.
 * Added a toggle button for background music
 * Added "?" help buttons throughout the GUI - to act as a guide for a child user
@@ -18,21 +18,21 @@
 
 ***
 
-8/10/19
+## 8/10/19
 * Reimplemented audio functionality - changed so it is now created in the background instead of through the GUI
 * Deleted unused pieces of code to tidy up after rearranging and changing old code
 * Debugging my changes
 
 ***
 
-9/10/19
+## 9/10/19
 * Added functionality to "?" help buttons to show help messages for each feature
 * Made the messages for "?" buttons show up on hover
 * Experimented with colour scheme to fit the help buttons with the rest of the GUI
 
 ***
 
-10/10/19
+## 10/10/19
 * Wrote and added the help messages to all "?" help buttons
 * Applied CSS to video player and changed the look and feel of that scene to fit the overall design
 * Adding text selection functionality for video creation process - able to select chunks of text and add them to a list, delete them from this list, or rearrange them in the list by moving them up or down - made it so that the video is made using all text within the list.
@@ -43,7 +43,7 @@
 
 ***
 
-11/10/19
+## 11/10/19
 * Updated .gitignore
 * Added comments to a large amount of code
 * Fixed minor error handling issues
@@ -52,7 +52,7 @@
 
 ***
 
-12/10/19
+## 12/10/19
 * Changed GUI layout and added more help buttons
 * Added multiple music options for the background music
 * Added a dropdown box with string representations of each song in it, so the user can select a background song and play it, and added the functionality to this, making it work with the toggle button as well.
@@ -60,20 +60,20 @@
 
 ***
 
-13/10/19 - N/A
+## 13/10/19 - N/A
 
 ***
 
-14/10/19
+## 14/10/19
 * Fixed the background music by manually uploading the music files to github
 
 ***
 
-15/10/19 - N/A
+## 15/10/19 - N/A
 
 ***
 
-16/10/19
+## 16/10/19
 * Experimented with colour scheme
 * Applied final colour scheme to the GUI background, buttons, text, etc.
 * Fixed broken serialization
@@ -82,18 +82,18 @@
 
 ***
 
-17/10/19
+## 17/10/19
 * Updated .gitignore
 
 ***
 
-18/10/19
+## 18/10/19
 * Commented a large amount of code and added JavaDocs to several classes
 * Set up and made the skeleton for my report and the user manual
 
 ***
 
-19/10/19
+## 19/10/19
 * Commented a large amount of code and added JavaDocs to several classes
 * Deleted unnecessary code and files
 * Refactored NewHomePage and NewVideoCreation to the names HomePage and VideoCreation for readability and so that the names reflect the purpose of these classes. Changed all references to these throughout the rest of the code to fit the new names.
@@ -107,7 +107,7 @@
 
 ***
 
-20/10/19
+## 20/10/19
 * More comments and javadocs added
 * Shorten help messages that show up when you hover over "?" help buttons - make it more usable for children
 * Brighten the background colours - were too faint before
@@ -116,7 +116,7 @@
 
 ***
 
-21/10/19
+## 21/10/19
 * Added a star icon and "?" help button to the review player - basis for favourites system
 * Updated serialization to include a Boolean favourite aspect 
 * Added extra column in the table on the home page representing whether each video is a favourite or not
@@ -128,7 +128,7 @@
 
 ***
 
-22/10/19
+## 22/10/19
 * TableView of videos on the home page now shows a star icon in the "favourite" column if the video has been added as a favourite, rather than "true" or "false"
 * Fixed the TableView column widths based on the above change
 * Added code that reduces the delay time between the user hovering over a help button and the help text actually appearing
