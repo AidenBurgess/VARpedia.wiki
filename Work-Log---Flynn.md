@@ -1,5 +1,5 @@
 ## 06/10/19
-* Team meeting
+* Team meeting with Aiden
 * Git and Trello setup
 * Planning
 * Redesigned and changed the GUI to fit the new brief
@@ -129,10 +129,37 @@
 ***
 
 ## 22/10/19
+* Researched and designed a title/logo/header image for the application
+* Revised the design of the home page - added the large title image and changed the size of the screen
+* Added new sections to the readme file
+* Made sure the notification icon on the review button didn't change colour
+* Added extra bad words to the inappropriate word blocker for the wiki search functionality - was missing some basic ones
+
+***
+
+## 23/10/19
 * TableView of videos on the home page now shows a star icon in the "favourite" column if the video has been added as a favourite, rather than "true" or "false"
 * Fixed the TableView column widths based on the above change
 * Added code that reduces the delay time between the user hovering over a help button and the help text actually appearing
 * Worked on the user manual
 * Worked on the report
+
+***
+
+## 24/10/19
+* Removed commented-out code and unnecessary spaces
+* Added comments to methods and classes that were missing them
+* Changed the comments and tooltips to fit the new icon of the favourite button - from "star" to "heart"
+* Took screenshots and edited these for the user manual
+* Met with Aiden and finished the user manual together
+
+***
+
+## 25/10/19
+* Added references to libraries, jar files, this repository, and fonts to the readme file
+* Refactored the VideoCreationController and RatingController classes so that their helper methods are in new helper classes named VideoCreationControllerHelper and RatingControllerHelper respectively.
+* Made extra changes to ReviewControllerHelper and ReviewController to further refactor these classes.
+* Shortened classes by removing unnecessary methods
+* Added to the HomePage javadoc to make it clear that this is the main class of the application (a.k.a. the class you run the application from)
 
 ***
