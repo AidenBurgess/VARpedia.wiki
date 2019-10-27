@@ -2,7 +2,7 @@
 * Initial meetup with Flynn for this project  
 * Setup git repo for project  
 * Planning how to split up work and work flow  
-* Initial design for project  
+* Initial design for project - mock scenes written on paper  
 * Setup Trello project  
 * Add initial ideas and issues to Trello  
 
